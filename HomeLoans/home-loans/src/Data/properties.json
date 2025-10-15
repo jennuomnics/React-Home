@@ -1,0 +1,307 @@
+{
+  "categories": [
+    {
+      "category": "Homes",
+      "items": [
+        {
+          "id": "b1d5a7b4-3e29-4f68-a9ce-61df24f991a2",
+          "title": "Modern 3BHK Villa",
+          "location": "Bangalore, Karnataka, IN - 560001",
+          "price": 12000,
+          "bhkType": "3BHK",
+          "bedrooms": 3,
+          "bathrooms": 3,
+          "kitchenCount": 1,
+          "pujaRoom": true,
+          "ac": true,
+          "nearbyAmenities": [
+            "Supermarket",
+            "Metro Station",
+            "Park"
+          ],
+          "description": "A spacious 3BHK villa with garden and parking space.",
+          "imageUrl": "https://www.bhg.com/thmb/H9VV9JNnKl-H1faFXnPlQfNprYw=/1799x0/filters:no_upscale():strip_icc()/white-modern-house-curved-patio-archway-c0a4a3b3-aa51b24d14d0464ea15d36e05aa85ac9.jpg",
+          "addedBy": 1
+        },
+        {
+          "id": "a0a5c1d1-4e87-49cc-b321-678e7e30136a",
+          "title": "2BHK Apartment in Pune",
+          "location": "Pune, Maharashtra, IN - 411045",
+          "price": 7500,
+          "bhkType": "2BHK",
+          "bedrooms": 2,
+          "bathrooms": 2,
+          "kitchenCount": 1,
+          "pujaRoom": true,
+          "ac": false,
+          "nearbyAmenities": [
+            "Supermarket",
+            "Metro Station",
+            "Park",
+            "D-mart"
+          ],
+          "description": "Compact and modern 2BHK flat in a gated society.",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/55f739f4e4b0550fcc13832a/1555510104579-3OHHEQS6TW8VGNBDVWIN/remodel-building-luxury-living-shenandoah-valley-virginia",
+          "addedBy": 1
+        },
+        {
+          "id": "15c37f11-94df-4e5f-9469-f3ab15f4414f",
+          "title": "Luxury Penthouse in Mumbai",
+          "location": "Bandra West, Mumbai, Maharashtra, IN - 400050",
+          "price": 25000,
+          "bhkType": "4BHK",
+          "bedrooms": 4,
+          "bathrooms": 4,
+          "kitchenCount": 2,
+          "pujaRoom": true,
+          "ac": true,
+          "nearbyAmenities": [
+            "Supermarket",
+            "Metro Station",
+            "Park"
+          ],
+          "description": "Sea-facing penthouse with premium amenities.",
+          "imageUrl": "https://www.bellacollina.com/hubfs/Real%20Estate/Custom%20Built%20Homes.jpg",
+          "addedBy": 1
+        },
+        {
+          "id": "be71f510-79de-404a-a782-3cf90f3b94b7",
+          "title": "Cozy 1BHK in Delhi",
+          "location": "Lajpat Nagar, Delhi, IN - 110024",
+          "price": 4500,
+          "bhkType": "1BHK",
+          "bedrooms": 1,
+          "bathrooms": 1,
+          "kitchenCount": 1,
+          "pujaRoom": true,
+          "ac": false,
+          "nearbyAmenities": [
+            "Supermarket",
+            "Metro Station",
+            "Park",
+            "PVR"
+          ],
+          "description": "Perfect for singles or couples, close to metro station.",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/55f739f4e4b0550fcc13832a/1555510104579-3OHHEQS6TW8VGNBDVWIN/remodel-building-luxury-living-shenandoah-valley-virginia",
+          "addedBy": 1
+        },
+        {
+          "id": "e43cf9a7-2558-4c44-9f07-7ab0b582dd93",
+          "title": "Independent House in Hyderabad",
+          "location": "Kondapur, Hyderabad, Telangana, IN - 500084",
+          "price": 9800,
+          "bhkType": "3BHK",
+          "bedrooms": 3,
+          "bathrooms": 3,
+          "kitchenCount": 1,
+          "pujaRoom": true,
+          "ac": true,
+          "nearbyAmenities": [
+            "Supermarket",
+            "Metro Station",
+            "Park"
+          ],
+          "description": "3BHK independent house in a peaceful neighborhood.",
+          "imageUrl": "https://winworldrealty.in/wp-content/uploads/2024/04/Are-Homes-Becoming-Unaffordable-For-The-Middle-Class-Home-Buyers.jpg",
+          "addedBy": 1
+        }
+      ]
+    },
+    {
+      "category": "Plots",
+      "items": [
+        {
+          "id": "b12f2e2b-4a9f-4dbf-a13e-219b0dcd7a4e",
+          "title": "Residential Plot in Bangalore",
+          "location": "Bangalore, Karnataka, IN - 560001",
+          "price": 96000,
+          "areaSqFt": 5000,
+          "plotType": "Residential",
+          "facingDirection": "East",
+          "roadWidth": "70 ft",
+          "availability": "Not Available",
+          "nearbyAmenities": [
+            "School",
+            "Metro Station",
+            "Supermarket"
+          ],
+          "description": "2400 sqft plot in a prime residential area with road access.",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsvw2Ps410NgWCK70xghydN35mwDrfxMEX2w&s",
+          "addedBy": 1
+        },
+        {
+          "id": "e8a4c893-f4b3-496b-a628-8a6e6db4e95a",
+          "title": "Corner Plot in Hyderabad",
+          "location": "Hyderabad, Telangana, IN - 500081",
+          "price": 72000,
+          "areaSqFt": 5000,
+          "plotType": "Industrial",
+          "facingDirection": "West",
+          "roadWidth": "60 ft",
+          "availability": "Available",
+          "nearbyAmenities": [
+            "SEZ",
+            "Warehouse",
+            "Logistics Park"
+          ],
+          "description": "East-facing corner plot in a gated layout.",
+          "imageUrl": "https://5.imimg.com/data5/SELLER/Default/2022/5/GS/KC/HP/11696438/residential-plot-for-sale-in-lucknow-500x500.jpg",
+          "addedBy": 1
+        },
+        {
+          "id": "46a02ec1-5ad3-4e4c-9c21-0b7de9d32e13",
+          "title": "Plot Near Beach in Goa",
+          "location": "Calangute, North Goa, Goa, IN - 403516",
+          "price": 114000,
+          "areaSqFt": 5000,
+          "plotType": "Vacation/Beachside",
+          "facingDirection": "North",
+          "roadWidth": "60 ft",
+          "availability": "Available",
+          "nearbyAmenities": [
+            "Beach",
+            "Resorts",
+            "Restaurants"
+          ],
+          "description": "Prime beachside plot ideal for resort or villa development.",
+          "imageUrl": "https://5.imimg.com/data5/VS/NC/GB/ANDROID-87851954/product-jpeg-500x500.jpg",
+          "addedBy": 1
+        },
+        {
+          "id": "c7b92481-02f3-4df0-9f0c-8b1125ebf65f",
+          "title": "Industrial Plot in Noida",
+          "location": "Noida Sector 62, Uttar Pradesh, IN - 201309",
+          "price": 132000,
+          "areaSqFt": 5000,
+          "plotType": "Industrial",
+          "facingDirection": "North-East",
+          "roadWidth": "60 ft",
+          "availability": "Available",
+          "nearbyAmenities": [
+            "SEZ",
+            "Warehouse",
+            "Logistics Park"
+          ],
+          "description": "Commercial/industrial plot near SEZ zone.",
+          "imageUrl": "https://5.imimg.com/data5/SELLER/Default/2023/10/355863176/PD/IA/QS/10662066/approved-residential-plots.jpg",
+          "addedBy": 1
+        },
+        {
+          "id": "97acb6fd-21e9-4f2a-b2fa-6d0d4c8d67cb",
+          "title": "Farm Plot in Pune Outskirts",
+          "location": "Pune, Maharashtra, IN - 411045",
+          "price": 36000,
+          "areaSqFt": 5000,
+          "plotType": "Agricultural",
+          "facingDirection": "South",
+          "roadWidth": "60 ft",
+          "availability": "Not Available",
+          "nearbyAmenities": [
+            "SEZ",
+            "Warehouse",
+            "Logistics Park"
+          ],
+          "description": "1-acre farmland plot suitable for weekend homes.",
+          "imageUrl": "https://www.dlfproperties.org.in/project_pics/dlf-ploted-development-banner-34265.jpg",
+          "addedBy": 1
+        }
+      ]
+    },
+    {
+      "category": "Flats",
+      "items": [
+        {
+          "id": "1c3de814-1e8b-4e24-9b64-14cfe2e92765",
+          "title": "2BHK Flat in Chennai",
+          "location": "Velachery, Chennai, Tamil Nadu, IN - 600042",
+          "price": 6200,
+          "floor": 5,
+          "parking": true,
+          "ac": true,
+          "bedrooms": 1,
+          "bathrooms": 1,
+          "balconies": 1,
+          "totalFloors": 7,
+  
+          "nearbyAmenities": [
+            "Mall",
+            "School",
+            "Bus Stop"
+          ],
+          "description": "2BHK semi-furnished apartment with lift and car parking.",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPnrqWdWoi1wMW_1t1Ni_rU6K-oZrrSLFGXyuCSAL8E-bi0sbc3n3M52GMcEFD21qy__o&usqp=CAU",
+          "addedBy": 2
+        },
+        {
+          "id": "6f5a0b56-b687-4f9b-a3b9-9d6d612b2a9e",
+          "title": "3BHK Premium Flat in Delhi",
+          "location": "Dwarka Sector 10, Delhi, IN - 110075",
+          "price": 8800,
+          "floor": 8,
+          "parking": true,
+          "ac": true,
+           "bedrooms": 1,
+          "bathrooms": 1,
+          "balconies": 1,
+          "totalFloors": 7,
+          "nearbyAmenities": [
+            "Metro",
+            "Market",
+            "Park"
+          ],
+          "description": "Luxury 3BHK flat with city view and modern interiors.",
+          "imageUrl": "https://img.staticmb.com/mbimages/project/Photo_h310_w462/2025/08/06/Project-Photo-8-Eminence-24-Vadodara-5434953_1000_1600_310_462.jpg",
+          "addedBy": 3
+        },
+    
+        {
+          "id": "7f8a4d1a-c99e-4ccf-b2ac-3a7a88971d4e",
+          "title": "Affordable Flat in Ahmedabad",
+          "location": "Maninagar, Ahmedabad, Gujarat, IN - 380008",
+          "price": 5200,
+          "floor": 2,
+        
+          "parking": true,
+        
+          "ac": false,
+           "bedrooms": 1,
+          "bathrooms": 1,
+          "balconies": 1,
+          "totalFloors": 7,
+         
+          "nearbyAmenities": [
+            "Supermarket",
+            "Bus Stop",
+            "Temple"
+          ],
+          "description": "Budget-friendly 2BHK flat with balcony and good ventilation.",
+          "imageUrl": "https://img.staticmb.com/mbimages/project/Photo_h310_w462/2025/08/06/Project-Photo-8-Eminence-24-Vadodara-5434953_1000_1600_310_462.jpg",
+          "addedBy": 2
+        },
+        {
+          "id": "03d4e65f-5307-41c3-9e6a-39b38fbd39e9",
+          "title": "Luxury Flat in Kolkata",
+          "location": "Salt Lake City, Kolkata, West Bengal, IN - 700091",
+          "price": 9500,
+          "floor": 10,
+         
+          "parking": true,
+        
+          "ac": true,
+           "bedrooms": 1,
+          "bathrooms": 1,
+          "balconies": 1,
+          "totalFloors": 7,
+          "nearbyAmenities": [
+            "IT Park",
+            "Mall",
+            "Hospital"
+          ],
+          "description": "High-rise luxury flat with full city skyline view.",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS3D2O3cvP563mwxlc9BXtvfuagYBZheRByKmfCIKbsGm3LjBsfo1KVOI5XPG3Ld8jhII&usqp=CAU",
+          "addedBy": 3
+        }
+      ]
+    }
+  ]
+}
